@@ -48,8 +48,8 @@ Carte Ethernet Ethernet :
    Suffixe DNS propre à la connexion. . . : 
    Adresse IPv6 de liaison locale. . . . .:
    Adresse IPv4. . . . . . . . . . . . . .: 192.168.X.X
-   Masque de sous-réseau. . . . . . . . . :
-   Passerelle par défaut. . . . . . . . . :
+   Masque de sous-réseau. . . . . . . . . :
+   Passerelle par défaut. . . . . . . . . :
 ```
 
 Prenez le paramètre IPv4 (les "X" sur l'exemple ci-dessus servent juste d'exemples).  
@@ -67,3 +67,7 @@ Une fois que toutes les informations aies été entrées vous pouvez revenir en 
 
 On reviens donc au menu principal, il vous suffit de vous connecter au serveur en cliquant sur "Connexion".
 Si vous n'avez pas d'erreur vous accéderez à l'interface suivante :
+
+![](https://sikelio.s-ul.eu/Pg97Wrt6)
+
+Si les informations que vous avez rentrées sont correctes vous pouvez dès à présent contrôler l'audio de votre ordinateur.
